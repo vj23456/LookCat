@@ -1,5 +1,8 @@
 KoolCenter LookCat Changelog
 ===========================================
+2.0
+   - update   使用新皮肤
+
 1.6
    - update   支持新的ddnsto域名
 
